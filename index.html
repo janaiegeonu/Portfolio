@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090e10" />
+    <meta name="description" content="Janai Egeonu — aspiring software engineer focused on full-stack development, secure backend systems and AI engineering." />
+    <meta name="author" content="Janai Egeonu" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Janai Egeonu — Software Engineer" />
+    <meta property="og:description" content="Building thoughtful digital products, reliable backend systems and intelligent software." />
+    <meta property="og:image" content="/images/janai-profile.jpg" />
+    <meta name="color-scheme" content="dark" />
+    <script type="application/ld+json">{
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Janai Egeonu",
+      "jobTitle": "Aspiring Software Engineer",
+      "email": "mailto:egeonujanai@gmail.com",
+      "url": "https://github.com/janaiegeonu",
+      "sameAs": [
+        "https://github.com/janaiegeonu",
+        "https://www.linkedin.com/in/janai-egeonu-53632836b",
+        "https://movipilot.site"
+      ],
+      "knowsAbout": ["Software Engineering", "Go", "Python", "JavaScript", "TypeScript", "React", "SQL", "AI Engineering"]
+    }</script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>Janai Egeonu — Software Engineer</title>
+  </head>
+  <body>
+    <div class="site-grain" aria-hidden="true"></div>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="transition-wash" id="transition-wash" aria-hidden="true">
+      <span class="transition-wash__label" id="transition-label">Moving through</span>
+    </div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#home" aria-label="Janai Egeonu home" data-nav="home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img">
+            <path d="M10 9.5h20M14 9.5v14.2c0 4-2.2 6.3-6 6.3M26 9.5v21" />
+            <path d="M26 17.5l7 6.5-7 6.5" />
+          </svg>
+        </span>
+        <span class="brand-name">JANAI<span class="brand-period">.</span></span>
+      </a>
+
+      <nav class="desktop-nav glass-panel" aria-label="Main navigation">
+        <a href="#home" data-nav="home" class="nav-link is-active">Home</a>
+        <a href="#about" data-nav="about" class="nav-link">About</a>
+        <a href="#skills" data-nav="skills" class="nav-link">Skills</a>
+        <a href="#work" data-nav="work" class="nav-link">Work</a>
+        <a href="#journey" data-nav="journey" class="nav-link">Journey</a>
+      </nav>
+
+      <a class="header-contact glass-button" href="#contact" data-nav="contact">
+        <span>Let’s talk</span><span class="button-arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="menu-toggle glass-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-menu glass-panel" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="#home" data-nav="home">Home <span>01</span></a>
+      <a href="#about" data-nav="about">About <span>02</span></a>
+      <a href="#skills" data-nav="skills">Skills <span>03</span></a>
+      <a href="#work" data-nav="work">Work <span>04</span></a>
+      <a href="#journey" data-nav="journey">Journey <span>05</span></a>
+      <a href="#contact" data-nav="contact">Contact <span>06</span></a>
+    </nav>
+
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow reveal" style="--reveal-delay: 80ms">
+            <span class="status-dot"></span>
+            <span>ASPIRING SOFTWARE ENGINEER</span>
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-index">01 / 06</span>
+          </div>
+
+          <h1 class="hero-title reveal" id="hero-title" style="--reveal-delay: 150ms">
+            Building ideas<br />into <span class="title-accent">intelligent</span><br />experiences<span class="title-period">.</span>
+          </h1>
+
+          <p class="hero-intro reveal" style="--reveal-delay: 230ms">
+            I’m <strong>Janai Egeonu</strong> — an aspiring software engineer focused on building strong full-stack skills, dependable backend systems and thoughtful digital products that solve real problems.
+          </p>
+
+          <div class="hero-actions reveal" style="--reveal-delay: 310ms">
+            <a class="button button--primary" href="#work" data-nav="work">
+              <span>Explore my work</span><span class="button-icon" aria-hidden="true">↘</span>
+            </a>
+            <a class="button button--quiet" href="#contact" data-nav="contact">
+              <span class="button-icon button-icon--outline" aria-hidden="true">↗</span><span>Get in touch</span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal" style="--reveal-delay: 390ms">
+            <div class="hero-meta__item">
+              <span class="meta-label">CURRENT FOCUS</span>
+              <span class="meta-value">Full-stack &amp; AI engineering</span>
+            </div>
+            <div class="hero-meta__divider"></div>
+            <div class="hero-meta__item">
+              <span class="meta-label">BASED IN</span>
+              <span class="meta-value">Nigeria · Open to opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-light-field" aria-hidden="true">
+          <span class="light-orb light-orb--teal"></span>
+          <span class="light-orb light-orb--coral"></span>
+          <span class="light-orb light-orb--amber"></span>
+          <span class="light-orb light-orb--ice"></span>
+        </div>
+
+        <div class="hero-visual reveal" style="--reveal-delay: 220ms" aria-label="Portrait area">
+          <div class="portrait-shell glass-panel">
+            <div class="portrait-topline"><span>PROFILE / 001</span><span class="portrait-live"><i></i> AVAILABLE</span></div>
+            <div class="portrait-frame" id="portrait-frame">
+              <!-- Replace /images/janai-profile.jpg with your own portrait. Keep the image inside this frame. -->
+              <img id="portrait-image" src="/images/janai-profile.jpg" alt="Portrait of Janai Egeonu" fetchpriority="high" />
+              <div class="portrait-placeholder" id="portrait-placeholder" aria-hidden="true">
+                <div class="placeholder-monogram">JE</div>
+                <span>YOUR PORTRAIT GOES HERE</span>
+              </div>
+              <div class="portrait-shine" aria-hidden="true"></div>
+            </div>
+            <div class="robot-host robot-host--hero" role="img" id="robot-host-home" data-robot-host="home" aria-label="Janai AI Bot, a 3D animated portfolio assistant">
+              <div class="robot-fallback" aria-hidden="true"><span class="robot-fallback__antenna"></span><span class="robot-fallback__head"><i></i><i></i><b></b></span></div>
+              <span class="robot-nameplate">JANAI AI BOT <i>● ONLINE</i></span>
+            </div>
+            <div class="portrait-caption"><span>JANAI EGEONU</span><span>SOFTWARE / BUILDER</span></div>
+          </div>
+          <div class="floating-chip floating-chip--top glass-panel" aria-hidden="true">
+            <span class="chip-glyph">{ }</span><span><b>Backend-minded</b><small>Built for reliability</small></span>
+          </div>
+          <div class="floating-chip floating-chip--bottom glass-panel" aria-hidden="true">
+            <span class="chip-glyph chip-glyph--mint">✳</span><span><b>Always learning</b><small>AI engineering · 2026</small></span>
+          </div>
+          <div class="visual-coordinate" aria-hidden="true">06° 27′ N &nbsp; 03° 24′ E</div>
+        </div>
+
+        <a class="hero-scroll" href="#about" data-nav="about" aria-label="Scroll to about section">
+          <span class="hero-scroll__line"></span><span>SCROLL TO EXPLORE</span><span class="hero-scroll__arrow">↓</span>
+        </a>
+        <div class="hero-side-note" aria-hidden="true">ENGINEER WITH INTENTION <span>✳</span> BUILD WITH PURPOSE</div>
+      </section>
+
+      <section class="section section-about" id="about" aria-labelledby="about-title">
+        <div class="section-head reveal">
+          <div class="section-kicker"><span>01</span> / THE PERSON BEHIND THE CODE</div>
+          <span class="section-side-label">A LITTLE CONTEXT</span>
+        </div>
+        <div class="robot-runway robot-runway--run" role="img" aria-label="Janai AI Bot running across the about section">
+          <div class="robot-runway__label">JANAI AI BOT <span>01 / QUICK INTRO</span></div>
+          <div class="robot-host" id="robot-host-about" data-robot-host="about"><div class="robot-fallback" aria-hidden="true"><span class="robot-fallback__antenna"></span><span class="robot-fallback__head"><i></i><i></i><b></b></span></div></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-heading reveal">
+            <h2 class="section-title" id="about-title">Curiosity first.<br /><span class="text-muted">Engineering always.</span></h2>
+            <p class="about-lead">I’m driven by the space where practical problem-solving meets thoughtful technology.</p>
+          </div>
+          <div class="about-copy reveal">
+            <p>I’m building my path as a software engineer with a focus on becoming a well-rounded full-stack developer. I enjoy creating modern applications, but I’m especially interested in the systems beneath the interface: backend architecture, data, security and the engineering decisions that make products dependable.</p>
+            <p>My learning is hands-on. I work with technologies such as Go, Python, JavaScript, SQL and React to turn ideas into working software, then refine the experience through iteration. I’m also actively moving toward AI engineering, with the goal of building useful, intelligent systems that combine strong software foundations with AI capabilities.</p>
+            <p>I value consistency, curiosity and learning by building. I’m open to opportunities where I can contribute, collaborate and keep growing.</p>
+            <a class="text-link" href="#journey" data-nav="journey">More about my journey <span>↗</span></a>
+          </div>
+        </div>
+        <div class="principles-row reveal">
+          <div class="principle"><span class="principle-index">01</span><span class="principle-name">Think clearly</span><span class="principle-note">Understand the problem before the code.</span></div>
+          <div class="principle"><span class="principle-index">02</span><span class="principle-name">Build reliably</span><span class="principle-note">Care about structure, security and detail.</span></div>
+          <div class="principle"><span class="principle-index">03</span><span class="principle-name">Keep evolving</span><span class="principle-note">Learn, experiment and improve continuously.</span></div>
+        </div>
+      </section>
+
+      <section class="section section-skills" id="skills" aria-labelledby="skills-title">
+        <div class="section-head reveal">
+          <div class="section-kicker"><span>02</span> / TOOLS &amp; TECHNOLOGIES</div>
+          <span class="section-side-label">A GROWING TOOLKIT</span>
+        </div>
+        <div class="robot-runway robot-runway--code" role="img" aria-label="Janai AI Bot working at a miniature desktop computer">
+          <div class="robot-runway__label">JANAI AI BOT <span>02 / BUILD MODE</span></div>
+          <div class="robot-host" id="robot-host-skills" data-robot-host="skills"><div class="robot-fallback" aria-hidden="true"><span class="robot-fallback__antenna"></span><span class="robot-fallback__head"><i></i><i></i><b></b></span></div></div>
+        </div>
+        <div class="skills-intro reveal">
+          <h2 class="section-title" id="skills-title">The tools I use<br /><span class="text-muted">to make things work.</span></h2>
+          <p>My toolkit is growing with every project. These are the technologies I’ve worked with and continue to develop through practical building.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top"><span class="skill-number">01</span><span class="skill-symbol">⌘</span></div>
+            <h3>Backend &amp; systems</h3>
+            <p>Building application logic, APIs and the foundations behind reliable products.</p>
+            <div class="skill-tags"><span>Go</span><span>Python</span><span>SQL</span><span>Linux</span></div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top"><span class="skill-number">02</span><span class="skill-symbol">◫</span></div>
+            <h3>Frontend development</h3>
+            <p>Creating responsive interfaces with attention to usability, visual quality and interaction.</p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span></div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top"><span class="skill-number">03</span><span class="skill-symbol">⌁</span></div>
+            <h3>Data &amp; integration</h3>
+            <p>Working with structured data and connecting application features to external services.</p>
+            <div class="skill-tags"><span>SQL</span><span>REST APIs</span><span>TMDB API</span><span>PostgreSQL</span><span>SQLite</span></div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__top"><span class="skill-number">04</span><span class="skill-symbol">⌘</span></div>
+            <h3>Tools &amp; workflow</h3>
+            <p>Using developer tools and version control to build, debug and ship collaboratively.</p>
+            <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Linux CLI</span><span>Vercel</span></div>
+          </article>
+        </div>
+        <div class="learning-strip glass-panel reveal">
+          <div class="learning-emblem" aria-hidden="true"><span>AI</span><i>✳</i></div>
+          <div><span class="meta-label">CURRENT LEARNING TRACK</span><h3>Exploring AI engineering</h3><p>Strengthening my software foundations while learning how to build practical AI-powered systems.</p></div>
+          <span class="learning-status"><i></i> IN PROGRESS</span>
+        </div>
+      </section>
+
+      <section class="section section-work" id="work" aria-labelledby="work-title">
+        <div class="section-head reveal">
+          <div class="section-kicker"><span>03</span> / SELECTED PROJECTS</div>
+          <span class="section-side-label">BUILT THROUGH PRACTICE</span>
+        </div>
+        <div class="work-intro reveal">
+          <div><h2 class="section-title" id="work-title">A few things<br /><span class="text-muted">I’ve brought to life.</span></h2></div>
+          <p>I prefer to show the thinking behind a project, not just the final screen. These builds reflect how I approach product ideas, engineering challenges and continuous improvement.</p>
+        </div>
+
+        <article class="project project--featured reveal">
+          <div class="project-visual project-visual--movipilot">
+            <div class="project-image-grid">
+              <div class="project-image-main image-slot" data-image="movipilot-cover.webp">
+                <img src="/images/movipilot-cover.webp" alt="MoviPilot platform overview screenshot" loading="lazy" />
+                <div class="image-fallback image-fallback--movie"><span class="fallback-kicker">MOVIPILOT / DISCOVER</span><strong>Find your<br />next story.</strong><span class="fallback-poster-row"><i></i><i></i><i></i><i></i></span></div>
+              </div>
+              <div class="project-image-side image-slot" data-image="movipilot-chatroom.webp">
+                <img src="/images/movipilot-chatroom.webp" alt="MoviPilot community chatroom screenshot" loading="lazy" />
+                <div class="image-fallback image-fallback--chat"><span class="fallback-kicker">COMMUNITY / LIVE</span><div class="chat-line"></div><div class="chat-line short"></div><div class="chat-line"></div><div class="chat-line tiny"></div></div>
+              </div>
+            </div>
+            <div class="project-float-label glass-panel"><span class="float-icon">✳</span><span>PRODUCT / 01<br /><b>Live platform</b></span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-index">01 — FEATURED BUILD</span><span class="project-status"><i></i> LIVE</span></div>
+            <h3>MoviPilot<span class="title-period">.</span></h3>
+            <p class="project-summary">A movie and series discovery platform built to make finding, saving and sharing what to watch feel effortless — with a full community experience behind it.</p>
+            <div class="project-feature-list">
+              <div><span>01</span><p><b>Discover &amp; explore</b> — discover movies, series and anime; explore trending, top-rated and upcoming titles, and use external entertainment-data integration for rich media details and recommendations.</p></div>
+              <div><span>02</span><p><b>Your personal watch space</b> — maintain a watchlist, track viewing activity, and organise titles into collections.</p></div>
+              <div><span>03</span><p><b>Community &amp; connection</b> — user profiles, username/public-ID discovery, friend marks, shared collections and social interactions.</p></div>
+              <div><span>04</span><p><b>Advanced chatroom</b> — community messaging with mentions, reactions, presence, image sharing and voice messages.</p></div>
+              <div><span>05</span><p><b>Reviews &amp; engagement</b> — ratings, reviews and likes that make discovery more social and personal.</p></div>
+              <div><span>06</span><p><b>Account &amp; platform systems</b> — email and Google sign-in, password recovery, password hashing, session-based authentication, API-driven content and a responsive custom interface.</p></div>
+            </div>
+            <div class="project-tech"><span>Go</span><span>JavaScript</span><span>HTML / CSS</span><span>PostgreSQL</span><span>TMDB API</span><span>Cloudflare R2</span></div>
+            <div class="project-actions">
+              <a class="button button--primary" href="https://movipilot.site" target="_blank" rel="noreferrer">Visit MoviPilot <span class="button-icon">↗</span></a>
+              <a class="text-link" href="https://github.com/janaiegeonu" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+            </div>
+            <p class="project-note">Product details reflect the features developed across the platform; individual features may continue to evolve.</p>
+          </div>
+        </article>
+
+        <article class="project project--secondary reveal">
+          <div class="ascii-visual">
+            <div class="terminal-window glass-panel">
+              <div class="terminal-bar"><span class="terminal-dots"><i></i><i></i><i></i></span><span>ascii-art-web-pro / terminal</span><span>GO</span></div>
+              <div class="terminal-body">
+                <p class="terminal-muted">$ go run .</p>
+                <p class="terminal-green">Welcome to ASCII Art Web Pro</p>
+                <p class="terminal-muted">What should we call you?</p>
+                <p><span class="terminal-caret">›</span> Janai</p>
+                <p class="terminal-muted">Choose a banner style:</p>
+                <p class="terminal-choice">[ 1 ] Standard&nbsp;&nbsp; [ 2 ] Shadow&nbsp;&nbsp; [ 3 ] Thinkertoy</p>
+                <pre class="ascii-output">     _    ____   ____ ___
+    / \  / ___| / ___|_ _|
+   / _ \ \___ \| |    | |
+  / ___ \ ___) | |___ | |
+ /_/   \_\____/ \____|___|</pre>
+                <p class="terminal-success">✓ Art generated successfully</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-content project-content--secondary">
+            <div class="project-topline"><span class="project-index">02 — CLI PROJECT</span><span class="project-status project-status--local"><i></i> RUN LOCALLY</span></div>
+            <h3>ASCII-Art Web Pro<span class="title-period">.</span></h3>
+            <p class="project-summary">A Go-powered command-line experience that turns ordinary text into expressive ASCII art — with a guided, interactive flow.</p>
+            <ul class="project-bullets">
+              <li>Transforms user text into ASCII art using selectable banner styles.</li>
+              <li>Lets users personalise output with colour and different art styles.</li>
+              <li>Collects the user’s name and guides them through a terminal interface designed to feel like a small interactive application.</li>
+              <li>Runs locally from the project directory with <code>go run .</code>.</li>
+            </ul>
+            <div class="project-tech"><span>Go</span><span>CLI</span><span>Terminal UI</span><span>String processing</span></div>
+            <div class="project-actions">
+              <a class="button button--secondary" href="https://github.com/janaiegeonu" target="_blank" rel="noreferrer">Find it on GitHub <span class="button-icon">↗</span></a>
+            </div>
+            <p class="project-note">Replace the GitHub link with the direct repository URL when you have it ready.</p>
+          </div>
+        </article>
+        <div class="work-footnote reveal"><span class="footnote-mark">✳</span><p>I’m more interested in building projects with real purpose than filling a page with unfinished demos. More work will appear here as I keep shipping.</p></div>
+      </section>
+
+      <section class="section section-journey" id="journey" aria-labelledby="journey-title">
+        <div class="section-head reveal">
+          <div class="section-kicker"><span>04</span> / LEARNING &amp; GROWTH</div>
+          <span class="section-side-label">THE WORK IN PROGRESS</span>
+        </div>
+        <div class="journey-grid">
+          <div class="journey-heading reveal">
+            <h2 class="section-title" id="journey-title">Still learning.<br /><span class="text-muted">Always building.</span></h2>
+            <p>Software engineering is a continuous process. I’m committed to improving my fundamentals, learning from real projects and getting better at building systems that matter.</p>
+          </div>
+          <div class="journey-timeline reveal">
+            <article class="timeline-item">
+              <span class="timeline-dot"></span><span class="timeline-date">CURRENT · 2026</span>
+              <div><h3>Learn2Earn Fellowship</h3><p class="timeline-organisation">Talent Nation · <a href="https://learn2earn.ng" target="_blank" rel="noreferrer">learn2earn.ng ↗</a></p><p>Active Fellow at Learn2Earn by Talent Nation, a programme focused on training world-class AI engineers. I’m strengthening my software engineering foundation through structured learning and practical development.</p></div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot timeline-dot--future"></span><span class="timeline-date">ONGOING</span>
+              <div><h3>Building toward AI engineering</h3><p class="timeline-organisation">Independent learning &amp; hands-on projects</p><p>Expanding my knowledge toward AI engineering so I can build useful AI-powered applications on top of strong software and backend fundamentals.</p></div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot timeline-dot--future"></span><span class="timeline-date">NEXT CHAPTER</span>
+              <div><h3>Collaborate, contribute, grow</h3><p class="timeline-organisation">Open to opportunities</p><p>Looking to contribute to meaningful projects, learn from experienced engineers and bring care, curiosity and consistency to a team.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-content reveal">
+          <div class="section-kicker"><span>05</span> / LET’S CONNECT</div>
+          <p class="contact-pretitle">HAVE A PROJECT, IDEA OR OPPORTUNITY?</p>
+          <h2 id="contact-title">Let’s build<br /><span class="text-muted">something meaningful.</span></h2>
+          <p class="contact-description">I’m open to opportunities, collaborations and conversations with people building thoughtful technology. I’d be glad to connect.</p>
+          <a class="contact-email" href="mailto:egeonujanai@gmail.com">egeonujanai@gmail.com <span>↗</span></a>
+        </div>
+        <div class="contact-links reveal">
+          <a href="https://github.com/janaiegeonu" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.2-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.2-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.5.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.7-4.5 4.9.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg></span><span><b>GitHub</b><small>Explore my code</small></span><span class="social-arrow">↗</span></a>
+          <a href="https://www.linkedin.com/in/janai-egeonu-53632836b" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.2 8.3H2.5v13.2h2.7V8.3ZM3.9 2.5a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2ZM21.5 13.9c0-4-2.1-5.9-4.9-5.9a4.2 4.2 0 0 0-3.8 2.1V8.3h-2.7v13.2h2.7v-6.5c0-1.7.3-3.4 2.5-3.4 2.1 0 2.2 2 2.2 3.5v6.4h2.7l1.3-7.6Z"/></svg></span><span><b>LinkedIn</b><small>Connect professionally</small></span><span class="social-arrow">↗</span></a>
+          <a href="mailto:egeonujanai@gmail.com"><span class="social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.6 5.2h16.8c.6 0 1 .4 1 1v11.6c0 .6-.4 1-1 1H3.6c-.6 0-1-.4-1-1V6.2c0-.6.4-1 1-1Zm.3 1.4 8.1 5.8 8.1-5.8"/></svg></span><span><b>Email</b><small>Start a conversation</small></span><span class="social-arrow">↗</span></a>
+        </div>
+        <div class="contact-bottom"><span class="availability"><i></i> OPEN TO WORK &amp; COLLABORATION</span><span class="contact-coordinate">JANAI EGEONU · NIGERIA</span></div>
+      </section>
+
+      <div class="robot-runway robot-runway--final" role="img" aria-label="Janai AI Bot holding a thank-you sign">
+        <div class="robot-runway__label">JANAI AI BOT <span>03 / MESSAGE COMPLETE</span></div>
+        <div class="robot-host" id="robot-host-contact" data-robot-host="contact"><div class="robot-fallback robot-fallback--final" aria-hidden="true"><span class="robot-fallback__antenna"></span><span class="robot-fallback__head"><i></i><i></i><b></b></span></div></div>
+        <div class="robot-final-note">THANKS FOR VIEWING MY PORTFOLIO</div>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home" data-nav="home">JANAI<span>.</span></a>
+      <p>Designed with intention. Built with curiosity.</p>
+      <span>© <span id="current-year">2026</span> Janai Egeonu</span>
+      <a class="back-to-top" href="#home" data-nav="home" aria-label="Back to top">↑</a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
