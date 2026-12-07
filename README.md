@@ -1,109 +1,313 @@
-# Janai Egeonu — Portfolio
+Janai Egeonu | Personal Developer Portfolio
 
-A responsive, single-page developer portfolio built with **HTML, CSS, TypeScript, Vite and Three.js**. The visual direction combines a premium dark interface, restrained liquid-glass surfaces, a bento-inspired card system and subtle technical motion.
+Aspiring Software Engineer · Full-Stack Development · Backend Engineering · AI Engineering
 
-## 1. Update from the previous portfolio version
+Welcome to the source code of my personal developer portfolio.
 
-This revision adds Three.js as a runtime dependency. To update an existing local copy, keep a backup of any personal images already added to `public/images/`, replace the project files with this folder's contents, and then run:
+This project represents my journey as an aspiring software engineer, my technical interests, the products I’ve built, and my continuous growth in software development.
 
-```bash
-rm -rf node_modules
+Designed with a modern liquid-glass aesthetic, interactive animations and a custom 3D assistant, this portfolio brings together visual creativity and engineering to create an engaging digital experience.
+
+Live Portfolio: Visit My Portfolio
+
+Developer: Janai Egeonu
+
+⸻
+
+About Me
+
+I’m Janai Egeonu, an aspiring software engineer focused on developing strong full-stack engineering skills, building reliable backend systems, and creating intelligent applications that solve real-world problems.
+
+My development journey revolves around understanding how software works beyond its interface — from backend architecture, database management and application security to frontend experiences and system design.
+
+I’ve worked with technologies including Go, Python, JavaScript, TypeScript, SQL, React, HTML, CSS and Linux to build and experiment with different software solutions.
+
+I’m also actively exploring Artificial Intelligence Engineering, with an interest in developing intelligent, AI-powered systems that combine software engineering with emerging AI technologies.
+
+I believe in continuous learning, practical problem-solving and building software that delivers meaningful value.
+
+Project Overview
+
+This portfolio was built to serve as a central place for presenting my technical abilities, development journey, personal projects and professional contact information.
+
+Rather than relying on a conventional static portfolio template, I wanted to create an experience that demonstrates both frontend creativity and practical engineering.
+
+Design Philosophy
+
+* Modern Liquid Glass UI: Translucent surfaces, layered backgrounds, subtle borders and refined glass effects.
+* Expressive Colour System: A carefully balanced combination of graphite, teal, sea-glass, amber and coral accents.
+* Interactive Motion Design: Smooth transitions, animated elements and responsive visual interactions.
+* 3D Character Experience: A custom Three.js robot assistant that introduces personality and movement throughout the portfolio.
+* Performance Consciousness: Optimised animation loops, viewport-aware rendering and reduced-motion support.
+* Responsive Experience: Layouts designed to adapt across desktop, tablet and mobile devices.
+
+Key Features
+
+1. Interactive Hero Section
+
+The hero section introduces my professional identity through:
+
+* Personal introduction and professional headline.
+* Dedicated portrait area.
+* Interactive navigation actions.
+* Animated ambient lighting and floating visual elements.
+* A custom 3D robot assistant named Janai AI Bot.
+* Cursor-responsive robot eyes that follow pointer movement.
+
+2. Janai AI Bot — 3D Assistant
+
+One of the distinctive elements of this portfolio is its custom-built 3D robot character, implemented with Three.js.
+
+The robot introduces a playful interactive element while maintaining the professional identity of the website.
+
+Its animations include:
+
+* An animated robot head positioned around the hero portrait.
+* Smooth pupil tracking that responds to mouse movement.
+* A running animation in the About section.
+* A desktop coding animation in the Skills section.
+* A final animated thank-you presentation.
+
+The robot uses a shared rendering approach and viewport-aware animation management to reduce unnecessary rendering work.
+
+3. About Section
+
+Provides an overview of my engineering interests, development philosophy and professional direction.
+
+4. Technical Skills
+
+Presents my technical skills and the technologies I work with across frontend development, backend engineering, databases and development tools.
+
+5. Featured Projects
+
+Showcases selected projects with descriptions, technology information, visual previews and links to explore them.
+
+MoviPilot: A full-stack movie discovery and recommendation platform.
+
+ASCII-Art Web Pro: A Go-powered command-line application that transforms ordinary text into customised ASCII-art output.
+
+6. Learning & Development Journey
+
+Highlights my ongoing technical development and participation in the Learn2Earn Fellowship by Talent Nation.
+
+7. Contact & Professional Links
+
+Provides direct access to my professional contact channels, GitHub and LinkedIn.
+
+⸻
+
+Featured Projects
+
+MoviPilot — Movie Discovery & Recommendation Platform
+
+Live Application: https://movipilot.site
+
+MoviPilot is a full-stack movie discovery platform designed to make exploring, organising and interacting with entertainment content more engaging.
+
+The application combines a modern interface with backend functionality, external API integration, authentication and community-oriented features.
+
+Key Features:
+
+* Movie and television discovery.
+* External TMDB API integration.
+* Trending and popular entertainment content.
+* Content exploration and browsing.
+* Personal watchlist management.
+* Personal collections and collection sharing.
+* User ratings and reviews.
+* Watch history and viewing activity.
+* User authentication and session management.
+* Google OAuth authentication.
+* Community interaction and social features.
+* User profiles and public identifiers.
+* Friend marking and community engagement.
+* Advanced real-time-oriented community chat experience.
+* Chat messaging, mentions and reactions.
+* Voice message and image attachment support.
+* Responsive interface and modern visual design.
+
+Technologies: Go, JavaScript, HTML, CSS, PostgreSQL, SQLite, TMDB API, Cloudflare R2 and Vercel.
+
+MoviPilot represents my practical experience working with backend application logic, authentication, databases, API integrations, file handling and frontend development.
+
+ASCII-Art Web Pro — Go CLI Application
+
+Repository: Explore the Source Code
+
+ASCII-Art Web Pro is a command-line application built entirely with Go.
+
+It transforms ordinary text into visually styled ASCII-art output while providing an interactive terminal experience.
+
+Key Features:
+
+* Text-to-ASCII-art conversion.
+* Multiple banner font styles.
+* Different ASCII-art rendering styles.
+* Customisable text colours.
+* Interactive terminal interface.
+* User-name collection and personalised output.
+* Animated terminal presentation.
+* Command-line interaction and input handling.
+
+The application demonstrates my understanding of Go fundamentals, terminal interaction, string manipulation, input processing and creative backend implementation.
+
+Technologies: Go, standard library packages and terminal-based interaction.
+
+Run Locally:
+
+git clone YOUR_ASCII_ART_REPOSITORY_URL
+cd YOUR_ASCII_ART_REPOSITORY
+go run .
+
+⸻
+
+Technology Stack
+
+The portfolio was developed using a lightweight modern frontend stack.
+
+Technology	Purpose
+HTML5	Semantic page structure
+CSS3	Responsive styling, layouts and liquid-glass effects
+TypeScript	Application logic and interactive behaviour
+JavaScript	Browser-based interactions and animations
+Three.js	Custom 3D robot and character animations
+Vite	Development server and production build tooling
+SVG	Scalable visual elements and illustrations
+Canvas API	Ambient animated background effects
+Web Animations API	Smooth browser animations
+View Transition API	Enhanced navigation transitions
+
+Development Tools
+
+* Git
+* GitHub
+* Linux
+* npm
+* Vercel
+
+Performance & Accessibility
+
+Performance and usability were considered throughout the implementation.
+
+Some of the optimisations include:
+
+* Viewport-aware 3D animation rendering.
+* Reduced rendering frequency for the robot.
+* Optimised device pixel ratios.
+* Reduced ambient animation workload.
+* Animation pausing when the relevant stage is outside the viewport.
+* Responsive layouts for different screen sizes.
+* Support for the prefers-reduced-motion accessibility preference.
+* Fallback presentation while 3D content initialises.
+
+These measures help balance visual quality with responsiveness and resource usage.
+
+Getting Started
+
+You can run the portfolio locally by following these steps.
+
+Prerequisites
+
+Make sure you have the following installed:
+
+* Node.js 24.x
+* npm
+* Git
+
+1. Clone the Repository
+
+git clone https://github.com/janaiegeonu/janai-egeonu-portfolio.git
+
+2. Navigate into the Project
+
+cd janai-egeonu-portfolio
+
+3. Install Dependencies
+
 npm install
-```
 
-The `npm install` step installs the new Three.js package and its TypeScript definitions. Your personal portrait and MoviPilot screenshots are not included in this source archive; copy them back into `public/images/` after replacing the project files.
+4. Start the Development Server
 
-## 2. Run locally
-
-Use Node.js 20.19+ or 22.12+ (Node.js 24 LTS is recommended for the current Vite 8 release line).
-
-```bash
-npm install
 npm run dev
-```
 
-Open the local URL printed by Vite.
+Open the local development URL provided by Vite in your browser.
 
-## 3. Production build
+5. Build for Production
 
-```bash
 npm run build
+
+This runs the TypeScript check and generates the optimised production build.
+
+The generated files are placed inside the dist/ directory.
+
+6. Preview the Production Build
+
 npm run preview
-```
 
-The build runs TypeScript's strict type-check first, then creates the static production site in `dist/`.
+This allows you to inspect the production build locally before deployment.
 
-## 4. Add your own images
+⸻
 
-Put your images in `public/images/` using these filenames, or update the corresponding `src` values in `index.html`:
+Deployment
 
-| File | Used for | Suggested image |
-| --- | --- | --- |
-| `janai-profile.jpg` | Hero portrait | Portrait with a simple/clean background; vertical crop, ideally 4:5 |
-| `movipilot-cover.webp` | Main MoviPilot project preview | Dashboard / explore page screenshot |
-| `movipilot-chatroom.webp` | MoviPilot chat preview | Community chatroom screenshot |
+This project is deployed using Vercel.
 
-The portrait and project screenshot areas already have designed fallbacks. If an image file is missing, the page shows the fallback instead of a broken-image icon.
+The deployment process uses the GitHub repository as its source.
 
-For the best portrait crop, use a sharp, well-lit photograph with your face in the upper-middle area. Avoid a very wide image; the hero frame is tall.
+Vercel Configuration
 
-## 5. Personal details to review before publishing
+Setting	Value
+Framework Preset	Vite
+Build Command	npm run build
+Output Directory	dist
+Install Command	npm install
+Node.js Version	24.x
 
-Open `index.html` and search for:
+Deployment Workflow
 
-- `Janai Egeonu` — name and metadata.
-- `egeonujanai@gmail.com` — email address (already supplied).
-- `https://www.linkedin.com/in/janai-egeonu-53632836b` — LinkedIn (tracking query parameters removed).
-- `https://github.com/janaiegeonu` — GitHub profile.
-- `https://movipilot.site` — live product URL.
+1. Push the project source code to GitHub.
+2. Import the repository into Vercel.
+3. Configure the Vite build settings.
+4. Deploy the application.
+5. Vercel builds and publishes the production website.
 
-**Important:** The ASCII-Art Web Pro button currently points to your GitHub profile because the exact repository URL was not supplied. Replace that `href` with the repository URL before publishing. The page does not invent a repository name.
+Future changes pushed to the connected production branch can trigger automatic deployments.
 
-Review the MoviPilot feature descriptions to ensure every item is currently available in the public version. Product features can change as the project evolves.
+Education & Continuous Learning
 
-## 6. Deploy to Vercel
+Learn2Earn Fellowship — Talent Nation
 
-1. Create a GitHub repository and push this project to its `main` branch.
-2. In Vercel, choose **Add New → Project**, import the repository and keep the detected Vite settings.
-3. Use these build settings if Vercel asks:
-   - Framework preset: `Vite`
-   - Build command: `npm run build`
-   - Output directory: `dist`
-   - Install command: `npm install`
-4. Deploy. No server-side environment variables are needed for this static portfolio.
+Currently an active fellow of Learn2Earn by Talent Nation, a training programme focused on developing world-class AI engineers.
 
-Vercel's Vite integration detects the framework and uses the production build output. Subsequent pushes to the production branch trigger new deployments.
+My learning interests include:
 
-## 7. Main project structure
+* Full-stack software development.
+* Backend architecture and systems programming.
+* Application security.
+* Database design and management.
+* Artificial Intelligence Engineering.
+* Building intelligent and AI-powered applications.
 
-```text
-janai-portfolio/
-├── index.html              # Content, page sections, metadata and image slots
-├── public/
-│   ├── favicon.svg
-│   └── images/              # Add your portrait and project screenshots here
-├── src/
-│   ├── main.ts              # Navigation, motion, observers and page ambience
-│   ├── robot.ts             # Three.js Janai AI Bot model and animation states
-│   └── style.css            # Responsive design system and liquid-glass styling
-├── package.json
-├── tsconfig.json
-└── README.md
-```
+Connect With Me
 
-## 8. Motion and accessibility notes
+I’m open to opportunities, collaborations, technical discussions and projects where I can contribute, learn and grow as a software engineer.
 
-- Navigation uses a custom expanding glass-lens transition, smooth section movement and a small Web Animations API heading-arrival effect rather than an abrupt default jump.
-- The View Transition API enhances the active navigation-state change in browsers that support it; ordinary navigation remains available as a fallback.
-- Reveal effects use `IntersectionObserver` and do not require a framework.
-- The ambient canvas is intentionally subtle, uses fewer particles and is capped at 30fps. A single Three.js robot scene is re-parented between selected stages; the renderer pauses when its stage is off-screen, uses a capped pixel ratio, and renders a static pose for reduced-motion visitors.
-- Mobile navigation includes keyboard Escape handling and ARIA state.
-- Keyboard users can navigate the page and see a custom focus outline on interactive controls.
+Platform	Link
+Email	egeonujanai@gmail.com
+GitHub	github.com/janaiegeonu
+LinkedIn	Janai Egeonu
+Portfolio	Visit Website
 
-## 9. Janai AI Bot
+⸻
 
-The bot is created procedurally with Three.js, so no external 3D model download is required. Its hero head keeps the eye whites still while the pupils follow the cursor across the entire hero area on mouse/trackpad devices. The four intentional appearances are: the floating head in the hero, a slow run-in along About, a coding-at-a-desk scene in Skills, and a high-contrast thank-you sign at the end. The bot is hidden through Work and Journey so those sections remain uncluttered. Its first WebGL frame is rendered immediately while the HTML fallback stays visible until that first frame is ready. Desktop rendering is capped at 45fps and mobile at 30fps; the loop pauses when its stage is off-screen. WebGL failure has a CSS fallback. Visitors who prefer reduced motion get a static 3D pose.
+A Note on the Project
 
-## 10. Content boundaries
+This portfolio is more than a personal website. It is a reflection of my engineering journey, my curiosity about technology and my commitment to continuously improving my ability to build useful software.
 
-This portfolio is a static presentation of your work. It does not claim to provide a downloadable CV, formal job history, client testimonials, certifications or public GitHub statistics, because those details were not provided. Add those only when you have accurate information to publish.
+I believe that becoming a good engineer requires more than knowing programming languages. It requires understanding problems, designing thoughtful solutions, writing maintainable code and continuously learning.
+
+I’m still learning, building and improving — and this portfolio will continue to evolve alongside that journey.
+
+Built with curiosity, creativity and a passion for software engineering.
+
+— Janai Egeonu
